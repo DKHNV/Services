@@ -13,10 +13,10 @@
         "208.103.161.16",
         "208.103.161.17"
       ],
-      "last_check": "2026-12-13T22:20:20Z",
+      "last_check": "2026-12-14T14:56:26Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-13T22:20:20Z",
+      "last_success": "2026-12-14T14:56:26Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -70,10 +70,10 @@
         "104.26.9.64",
         "172.67.74.142"
       ],
-      "last_check": "2026-12-13T22:20:20Z",
+      "last_check": "2026-12-14T14:56:26Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-13T22:20:20Z",
+      "last_success": "2026-12-14T14:56:26Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -123,10 +123,10 @@
         "104.20.44.182",
         "172.66.175.138"
       ],
-      "last_check": "2026-12-13T22:20:20Z",
+      "last_check": "2026-12-14T14:56:26Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-13T22:20:20Z",
+      "last_success": "2026-12-14T14:56:26Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -173,10 +173,10 @@
         "104.20.25.166",
         "172.66.168.84"
       ],
-      "last_check": "2026-12-13T22:20:20Z",
+      "last_check": "2026-12-14T14:56:26Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-13T22:20:20Z",
+      "last_success": "2026-12-14T14:56:26Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -224,10 +224,10 @@
         "104.26.9.38",
         "172.67.71.71"
       ],
-      "last_check": "2026-12-13T22:20:20Z",
+      "last_check": "2026-12-14T14:56:26Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-13T22:20:20Z",
+      "last_success": "2026-12-14T14:56:26Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -274,12 +274,13 @@
       "first_seen": "2026-08-21T07:50:39Z",
       "hostname": "cftools.software",
       "ipv4": [
-        "172.64.80.1"
+        "104.21.72.55",
+        "172.67.175.168"
       ],
-      "last_check": "2026-12-13T22:20:20Z",
+      "last_check": "2026-12-14T14:56:26Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-13T22:20:20Z",
+      "last_success": "2026-12-14T14:56:26Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -287,21 +288,24 @@
         "1.1.1.1": {
           "canonical_name": "cftools.software",
           "ipv4": [
-            "172.64.80.1"
+            "104.21.72.55",
+            "172.67.175.168"
           ],
           "status": "OK"
         },
         "8.8.8.8": {
           "canonical_name": "cftools.software",
           "ipv4": [
-            "172.64.80.1"
+            "104.21.72.55",
+            "172.67.175.168"
           ],
           "status": "OK"
         },
         "9.9.9.9": {
           "canonical_name": "cftools.software",
           "ipv4": [
-            "172.64.80.1"
+            "104.21.72.55",
+            "172.67.175.168"
           ],
           "status": "OK"
         }
@@ -323,10 +327,10 @@
         "104.20.25.166",
         "172.66.168.84"
       ],
-      "last_check": "2026-12-13T22:20:20Z",
+      "last_check": "2026-12-14T14:56:26Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-13T22:20:20Z",
+      "last_success": "2026-12-14T14:56:26Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -373,10 +377,10 @@
         "104.20.25.166",
         "172.66.168.84"
       ],
-      "last_check": "2026-12-13T22:20:20Z",
+      "last_check": "2026-12-14T14:56:26Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-13T22:20:20Z",
+      "last_success": "2026-12-14T14:56:26Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -423,10 +427,10 @@
         "104.20.44.182",
         "172.66.175.138"
       ],
-      "last_check": "2026-12-13T22:20:20Z",
+      "last_check": "2026-12-14T14:56:26Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-13T22:20:20Z",
+      "last_success": "2026-12-14T14:56:26Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -473,10 +477,10 @@
         "104.20.44.182",
         "172.66.175.138"
       ],
-      "last_check": "2026-12-13T22:20:20Z",
+      "last_check": "2026-12-14T14:56:26Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-13T22:20:20Z",
+      "last_success": "2026-12-14T14:56:26Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -523,10 +527,10 @@
         "104.20.44.182",
         "172.66.175.138"
       ],
-      "last_check": "2026-12-13T22:20:20Z",
+      "last_check": "2026-12-14T14:56:26Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-13T22:20:20Z",
+      "last_success": "2026-12-14T14:56:26Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -573,10 +577,10 @@
         "104.20.25.166",
         "172.66.168.84"
       ],
-      "last_check": "2026-12-13T22:20:20Z",
+      "last_check": "2026-12-14T14:56:26Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-13T22:20:20Z",
+      "last_success": "2026-12-14T14:56:26Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -623,10 +627,10 @@
         "104.20.25.166",
         "172.66.168.84"
       ],
-      "last_check": "2026-12-13T22:20:20Z",
+      "last_check": "2026-12-14T14:56:26Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-13T22:20:20Z",
+      "last_success": "2026-12-14T14:56:26Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -673,10 +677,10 @@
         "104.20.25.166",
         "172.66.168.84"
       ],
-      "last_check": "2026-12-13T22:20:20Z",
+      "last_check": "2026-12-14T14:56:26Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-13T22:20:20Z",
+      "last_success": "2026-12-14T14:56:26Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -723,10 +727,10 @@
         "104.20.25.166",
         "172.66.168.84"
       ],
-      "last_check": "2026-12-13T22:20:20Z",
+      "last_check": "2026-12-14T14:56:26Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-13T22:20:20Z",
+      "last_success": "2026-12-14T14:56:26Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -773,10 +777,10 @@
         "104.20.25.166",
         "172.66.168.84"
       ],
-      "last_check": "2026-12-13T22:20:20Z",
+      "last_check": "2026-12-14T14:56:26Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-13T22:20:20Z",
+      "last_success": "2026-12-14T14:56:26Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -823,10 +827,10 @@
         "104.20.25.166",
         "172.66.168.84"
       ],
-      "last_check": "2026-12-13T22:20:20Z",
+      "last_check": "2026-12-14T14:56:26Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-13T22:20:20Z",
+      "last_success": "2026-12-14T14:56:26Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -875,10 +879,10 @@
         "208.103.161.16",
         "208.103.161.17"
       ],
-      "last_check": "2026-12-13T22:20:20Z",
+      "last_check": "2026-12-14T14:56:26Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-13T22:20:20Z",
+      "last_success": "2026-12-14T14:56:26Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -931,10 +935,10 @@
         "208.103.161.32",
         "208.103.161.33"
       ],
-      "last_check": "2026-12-13T22:20:20Z",
+      "last_check": "2026-12-14T14:56:26Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-13T22:20:20Z",
+      "last_success": "2026-12-14T14:56:26Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -983,10 +987,10 @@
         "208.103.161.16",
         "208.103.161.17"
       ],
-      "last_check": "2026-12-13T22:20:20Z",
+      "last_check": "2026-12-14T14:56:26Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-13T22:20:20Z",
+      "last_success": "2026-12-14T14:56:26Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1039,10 +1043,10 @@
         "104.20.44.182",
         "172.66.175.138"
       ],
-      "last_check": "2026-12-13T22:20:20Z",
+      "last_check": "2026-12-14T14:56:26Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-13T22:20:20Z",
+      "last_success": "2026-12-14T14:56:26Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1090,10 +1094,10 @@
         "104.26.9.64",
         "172.67.74.142"
       ],
-      "last_check": "2026-12-13T22:20:20Z",
+      "last_check": "2026-12-14T14:56:26Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-13T22:20:20Z",
+      "last_success": "2026-12-14T14:56:26Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1144,10 +1148,10 @@
         "104.26.9.38",
         "172.67.71.71"
       ],
-      "last_check": "2026-12-13T22:20:20Z",
+      "last_check": "2026-12-14T14:56:26Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-13T22:20:20Z",
+      "last_success": "2026-12-14T14:56:26Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1197,10 +1201,10 @@
         "104.20.25.166",
         "172.66.168.84"
       ],
-      "last_check": "2026-12-13T22:20:20Z",
+      "last_check": "2026-12-14T14:56:26Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-13T22:20:20Z",
+      "last_success": "2026-12-14T14:56:26Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1249,10 +1253,10 @@
         "208.103.161.16",
         "208.103.161.17"
       ],
-      "last_check": "2026-12-13T22:20:20Z",
+      "last_check": "2026-12-14T14:56:26Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-13T22:20:20Z",
+      "last_success": "2026-12-14T14:56:26Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1307,10 +1311,10 @@
         "208.103.161.16",
         "208.103.161.17"
       ],
-      "last_check": "2026-12-13T22:20:20Z",
+      "last_check": "2026-12-14T14:56:26Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-13T22:20:20Z",
+      "last_success": "2026-12-14T14:56:26Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1363,10 +1367,10 @@
         "208.103.161.32",
         "208.103.161.33"
       ],
-      "last_check": "2026-12-13T22:20:20Z",
+      "last_check": "2026-12-14T14:56:26Z",
       "last_negative": null,
       "last_result": "OK",
-      "last_success": "2026-12-13T22:20:20Z",
+      "last_success": "2026-12-14T14:56:26Z",
       "negative_observations": 0,
       "negative_since": null,
       "quarantined_at": null,
@@ -1403,6 +1407,6 @@
       "status": "active"
     }
   },
-  "updated_at": "2026-12-13T22:20:20Z",
+  "updated_at": "2026-12-14T14:56:26Z",
   "version": 2
 }
